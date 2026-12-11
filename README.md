@@ -75,7 +75,7 @@ Custom ERPNext development for business workflows and accounting automation.
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=nishchayhk&theme=github-dark&hide_border=true)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishchayhk&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishchayhk&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nishchayhk&layout=compact&theme=github_dark&hide_border=true)
 
