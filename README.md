@@ -86,7 +86,7 @@ Custom ERPNext development for business workflows and accounting automation.
 I'm open to exciting software development opportunities, freelance projects, and collaborations.
 
 - GitHub: [@nishchayhk](https://github.com/nishchayhk)
-- Portfolio: Coming soon
+- Portfolio: https://nishchay-hk-portfolio.netlify.app/
 
 ---
 
