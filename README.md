@@ -71,18 +71,6 @@ Custom ERPNext development for business workflows and accounting automation.
 
 ---
 
-## 📊 GitHub Activity
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=nishchayhk&theme=github-dark&hide_border=true&hide_total_contributions=true)](https://github.com/nishchayhk)
-
-[View My GitHub Contributions](https://github.com/nishchayhk)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishchayhk&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nishchayhk&layout=compact&theme=github_dark&hide_border=true)
-
----
-
 ### 🤝 Let's Connect
 
 I'm open to exciting software development opportunities, freelance projects, and collaborations.
